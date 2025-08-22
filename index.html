@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StepByStep Math</title>
+  <meta name="description" content="Step-by-step solved math exercises for university students: Calculus, Linear Algebra, Differential Equations, Probability & Statistics." />
+  <style>
+    :root{
+      --primary:#1e3a8a;
+      --accent:#f97316;
+      --bg:#f9f9f9;
+      --text:#333;
+      --card:#fff;
+    }
+    *{box-sizing:border-box}
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height:1.6;
+    }
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 20px;
+    }
+    .header-wrap{
+      max-width: 1100px;
+      margin: 0 auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .brand{font-weight:700;font-size:20px}
+    nav a {
+      margin: 0 12px;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    .container {
+      max-width: 1100px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    h1, h2 { color: var(--primary); margin-top:0; }
+    .hero{
+      background:#eef2ff;
+      border:1px solid #dbe2ff;
+      border-radius:14px;
+      padding:28px 22px;
+      display:grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap:18px;
+      align-items:center;
+    }
+    .hero p{margin:10px 0 18px}
+    .hero .btn{margin-right:8px}
+    .hero-ill{
+      background:white;
+      border-radius:12px;
+      padding:18px;
+      border:1px dashed #cbd5e1;
+      text-align:center;
+      font-size:14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      text-align: left;
+      border:1px solid #ececec;
+    }
+    .card h3{margin:0 0 8px}
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 16px;
+      background: var(--accent);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight:700;
+    }
+    .btn.secondary{background:#0ea5e9}
+    .note{font-size:13px;color:#666}
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 14px;
+      margin-top: 40px;
+    }
+    @media (max-width:800px){
+      .hero{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-wrap">
+      <div class="brand">StepByStep Math</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#lessons">Lessons</a>
+        <a href="#payment">Payment</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="home">
+    <section class="hero">
+      <div>
+        <h1>University Math Solutions – Step by Step</h1>
+        <p>Clear, worked solutions for Calculus, Linear Algebra, Differential Equations, and Probability & Statistics. Perfect for exam prep.</p>
+        <a class="btn" href="#lessons">Explore Lessons</a>
+        <a class="btn secondary" href="#payment">Get Access</a>
+        <p class="note">Instant delivery after payment confirmation.</p>
+      </div>
+      <div class="hero-ill">
+        <strong>Sample Problems</strong>
+        <div style="margin-top:10px;text-align:left">
+          ∫ (2x + 3) dx = x² + 3x + C<br/>
+          det(A) = λ₁·λ₂·...·λₙ<br/>
+          P(X=k) = C(n,k) p^k (1-p)^{n-k}<br/>
+          y' + y = e^x → y = Ce^{-x} + 0.5 e^x
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="container" id="lessons">
+    <h2>Lessons</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Calculus</h3>
+        <p>Limits, derivatives, integrals, series, multivariable.</p>
+        <a class="btn" href="#payment">Get Solutions</a>
+      </div>
+      <div class="card">
+        <h3>Linear Algebra</h3>
+        <p>Matrices, vector spaces, eigenvalues & eigenvectors.</p>
+        <a class="btn" href="#payment">Get Solutions</a>
+      </div>
+      <div class="card">
+        <h3>Differential Equations</h3>
+        <p>First order, higher order, systems, PDEs & applications.</p>
+        <a class="btn" href="#payment">Get Solutions</a>
+      </div>
+      <div class="card">
+        <h3>Probability & Statistics</h3>
+        <p>Distributions, estimation, hypothesis testing, inference.</p>
+        <a class="btn" href="#payment">Get Solutions</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="payment">
+    <h2>Payment</h2>
+    <p>Pay securely via <strong>USDT (TRC20)</strong> using RedotPay.</p>
+    <ol>
+      <li>Click the button below to pay with USDT.</li>
+      <li>Send a screenshot of the payment + exercise title to <strong>youremail@gmail.com</strong>.</li>
+      <li>Receive your solution link within 24 hours.</li>
+    </ol>
+    <a class="btn" href="https://redotpay.com" target="_blank" rel="noopener">Pay with RedotPay</a>
+    <p class="note">Need PayPal/Stripe? Contact us by email.</p>
+  </section>
+
+  <section class="container" id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:youremail@gmail.com">youremail@gmail.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/yourpage" target="_blank" rel="noopener">@yourpage</a></p>
+    <p>YouTube: StepByStep Math</p>
+  </section>
+
+  <footer>
+    © 2025 StepByStep Math • All rights reserved.
+  </footer>
+</body>
+</html>
